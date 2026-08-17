@@ -39,6 +39,7 @@
 
             <Spinner
                 android:id="@+id/spinnerTipoUsuario"
+                style="@style/Spinnerstyle"
                 android:layout_width="match_parent"
                 android:layout_height="48dp"
                 android:background="@drawable/bg_input"
@@ -83,13 +84,13 @@
                 style="@style/FieldLabel"
                 android:text="Confirmar Senha" />
 
+            <!-- Data de Nascimento -->
             <EditText
                 android:id="@+id/edtConfirmarSenha"
                 style="@style/FieldInput"
                 android:hint="Conf. Senha"
                 android:inputType="textPassword" />
 
-            <!-- Data de Nascimento -->
             <TextView
                 style="@style/FieldLabel"
                 android:text="Data de Nascimento" />
@@ -109,6 +110,7 @@
 
             <Spinner
                 android:id="@+id/spinnerEstado"
+                style="@style/Spinnerstyle"
                 android:layout_width="match_parent"
                 android:layout_height="48dp"
                 android:layout_marginBottom="14dp"

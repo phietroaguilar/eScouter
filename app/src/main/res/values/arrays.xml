@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string-array name="estados_brasil">
-        <item>Selecione um estado</item>
         <item>Acre</item>
         <item>Alagoas</item>
         <item>Amapá</item>
@@ -29,5 +28,10 @@
         <item>São Paulo</item>
         <item>Sergipe</item>
         <item>Tocantins</item>
+    </string-array>
+
+    <string-array name="tipo_de_usuario">
+        <item>Atleta</item>
+        <item>Clube/Olheiro</item>
     </string-array>
 </resources>
